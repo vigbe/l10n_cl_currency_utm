@@ -10,7 +10,7 @@
                     <button name="action_l10n_cl_utm_update_rate"
                             type="object"
                             string="Update UTM Rate"
-                            invisible="name != 'UTM'"/>
+                            attrs="{'invisible': [('name', '!=', 'UTM')]}"/>
                 </div>
             </xpath>
         </field>

@@ -1,6 +1,6 @@
 {
     "name": "Chile - UTM Currency",
-    "version": "19.0.1.0.0",
+    "version": "16.0.1.0.0",
     "summary": "UTM (Unidad Tributaria Mensual) as a currency for the Chilean localization",
     "description": """
 Chile - UTM Currency
