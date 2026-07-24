@@ -1,0 +1,15 @@
+# Local Pi runtime state
+.atl/
+
+# Python / Odoo
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
